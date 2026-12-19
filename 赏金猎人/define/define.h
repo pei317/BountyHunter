@@ -1,0 +1,103 @@
+#pragma once
+#define USER_STEP 5
+
+//游戏界面
+#define BACK_W 1000
+#define BACK_H 700
+
+#define BUTTON_COPY_H 100
+#define BUTTON_COPY_W 282
+#define BUTTON_FORMAL_H 100
+#define BUTTON_FORMAL_W 281
+#define BUTTON_STORE_W 160
+#define BUTTON_STORE_H 160
+#define BUTTON_RETURN_W 60
+#define BUTTON_RETURN_H 60
+#define BUTTON_BUY_W 150
+#define BUTTON_BUY_H 75
+
+#define APP_BEGIN 0
+#define APP_GAME_COPY 1
+#define APP_GAME_FORMAL 2
+#define APP_STORE 3
+
+//掉宝
+#define MONEY_W 60
+#define MONEY_H 60
+
+//人物
+#define USER 3
+#define USER_STEP 5
+#define USER_BLOOD 5
+#define USER_BEGIN_W 350
+#define USER_BEGIN_H 350
+#define USER_GAME_W 120
+#define USER_GAME_H 120
+
+//血量
+#define BLOOD_BOX_H 60
+#define BLOOD_BOX_W 234
+#define BLOOD_W 42
+
+//金币
+#define MONEY_BOX_H 60
+#define MONEY_BOX_W 120
+#define MONEY_LOGO_W 50
+
+//目标积分板
+#define SCORE_BOX_W 204
+#define SCORE_BOX_H 60
+
+//出口
+#define OUT_DOOR_W 100
+#define OUT_DOOR_H 100
+
+//炮弹
+#define GUNNER_W 52
+#define GUNNER_H 22
+#define GUNNER_STEP 20
+#define GUNNER_HURT 1
+
+//坦克
+#define MONSTER_WEAK 0
+#define MONSTER_STRONG 1
+#define MONSTER_WEAK_W 120
+#define MONSTER_WEAK_H 120
+#define MONSTER_WEAK_STEP 5
+#define MONSTER_WEAK_BLOOD 1
+#define MONSTER_WEAK_HURT 1
+#define MONSTER_STRONG_W 180
+#define MONSTER_STRONG_H 180
+#define MONSTER_STRONG_STEP 4
+#define MONSTER_STRONG_BLOOD 3
+#define MONSTER_STRONG_HURT 2
+#define MONSTER_STRONG_W 180
+#define MONSTER_STRONG_H 180
+
+//定时器
+#define CHECK_KEYDOWN_TIMER 1
+#define CHECK_KEYDOWN_INTERVAL 10
+
+#define GUNNER_MOVE_TIMER 2
+#define GUNNER_MOVE_INTERVAL 7
+
+#define MONSTER_CREATE_TIMER 3
+#define MONSTER_CREATE_INTERVAL 2000
+
+#define MONSTER_MOVE_TIMER 4
+#define MONSTER_MOVE_INTERVAL 20
+
+#define CHECK_HIT_TIMER 5
+#define CHECK_HIT_INTERVAL 5
+
+#define MONSTER_SEND_TIMER 6
+#define MONSTER_SEND_INTERVAL 1000
+
+#define ENEMY_HURT_TIMER 7
+#define ENEMY_HURT_INTERVAL 5
+
+#define CHANGE_IMAGE_TIMER 8
+#define CHANGE_IMAGE_INTERVAL 400
+
+#define GAME_SUCCESS_TIMER 9
+#define GAME_SUCCESS_INTERVAL 20

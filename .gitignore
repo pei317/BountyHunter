@@ -1,0 +1,14 @@
+# Visual Studio 生成目录与缓存
+.vs/
+Debug/
+x64/
+*.user
+*.suo
+*.pdb
+*.exe
+*.ilk
+*.obj
+*.tlog
+*.idb
+*.pch
+*.ipch

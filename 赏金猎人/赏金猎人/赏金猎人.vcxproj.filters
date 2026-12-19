@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="CGameFrame">
+      <UniqueIdentifier>{e561aa00-5f7a-4e7d-b29f-db2f653ac0eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CPlayerApp">
+      <UniqueIdentifier>{5d15f02d-aa46-4335-bb2f-36b97cf2b380}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CGunnerList">
+      <UniqueIdentifier>{de94c444-1a91-4b0b-a960-8da84c669137}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMonsterList">
+      <UniqueIdentifier>{c9631988-7318-4387-8c22-2f82c0fb64ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CUser">
+      <UniqueIdentifier>{8cdae20b-7e69-4887-804e-e2989ec2941e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CGunnerClothes">
+      <UniqueIdentifier>{26d2a677-d421-4f49-b254-c32812ebd7f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CUserClothes">
+      <UniqueIdentifier>{d5dcfc8e-8fbf-439a-b30f-d6e663f3aece}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="define">
+      <UniqueIdentifier>{b909e68e-750f-47cf-9d89-85472e0a438c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CBack">
+      <UniqueIdentifier>{c7d306dd-27d7-4891-86d2-c9b7d9127063}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\CGameFrame\CGameFrame.cpp">
+      <Filter>CGameFrame</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CPlayerApp\CPlayerApp.cpp">
+      <Filter>CPlayerApp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CGunnerList\CGunner.cpp">
+      <Filter>CGunnerList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CGunnerList\CGunnerList.cpp">
+      <Filter>CGunnerList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CMonsterList\CMonster.cpp">
+      <Filter>CMonsterList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CMonsterList\CMonsterList.cpp">
+      <Filter>CMonsterList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CUser\CUser.cpp">
+      <Filter>CUser</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CGunnerClothes\CGunnerClothes.cpp">
+      <Filter>CGunnerClothes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CUserClothes\CUserClothes.cpp">
+      <Filter>CUserClothes</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CBack\CBack.cpp">
+      <Filter>CBack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CMonsterList\CMonster_weak.cpp">
+      <Filter>CMonsterList</Filter>
+    </ClCompile>
+    <ClCompile Include="..\CMonsterList\CMonster_strong.cpp">
+      <Filter>CMonsterList</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\CGameFrame\CGameFrame.h">
+      <Filter>CGameFrame</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CPlayerApp\CPlayerApp.h">
+      <Filter>CPlayerApp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CGunnerList\CGunner.h">
+      <Filter>CGunnerList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CGunnerList\CGunnerList.h">
+      <Filter>CGunnerList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CMonsterList\CMonster.h">
+      <Filter>CMonsterList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CMonsterList\CMonsterList.h">
+      <Filter>CMonsterList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CUser\CUser.h">
+      <Filter>CUser</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CGunnerClothes\CGunnerClothes.h">
+      <Filter>CGunnerClothes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CUserClothes\CUserClothes.h">
+      <Filter>CUserClothes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\define\define.h">
+      <Filter>define</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CBack\CBack.h">
+      <Filter>CBack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CMonsterList\CMonster_weak.h">
+      <Filter>CMonsterList</Filter>
+    </ClInclude>
+    <ClInclude Include="..\CMonsterList\CMonster_strong.h">
+      <Filter>CMonsterList</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
